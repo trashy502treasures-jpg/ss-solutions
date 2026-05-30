@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S&S Solutions</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f8fafc;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.75)),
+                url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1600&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+header h1 {
+    font-size: 4rem;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 1.25rem;
+    color: #d1d5db;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+}
+
+section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 70px 20px;
+}
+
+.about,
+.contact,
+.review-box {
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.3);
+}
+
+h2 {
+    color: #60a5fa;
+    margin-bottom: 20px;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.3);
+}
+
+.card h3 {
+    color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #334155;
+    color: white;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 14px 28px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #020617;
+    color: #cbd5e1;
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2.5rem;
+    }
+
+    header {
+        padding: 90px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>S&S Solutions</h1>
+    <p>Elite Residential Trades • Tree Services • Private Security Operations</p>
+    <a href="#contact" class="btn">Contact Us Today</a>
+</header>
+
+<section>
+    <div class="about">
+        <h2>About Us</h2>
+
+        <p>
+            From the ground up to the shadows, we have you covered.
+            S&S Solutions is your premier choice for comprehensive
+            residential trades and private security services.
+        </p>
+
+        <br>
+
+        <p>
+            Whether you need expert property upgrades or confidential
+            security and asset protection, our team delivers elite
+            results with total reliability.
+        </p>
+
+        <br>
+
+        <p>
+            Residential trades, framing, remodeling, roofing,
+            tree trimming, private security operations,
+            confidential surveillance, tracking, and private investigations.
+        </p>
+
+        <br>
+
+        <p>
+            Fully dedicated to building your property and protecting your peace of mind.
+        </p>
+    </div>
+
+    <div class="services">
+        <div class="card">
+            <h3>Construction & Remodeling</h3>
+            <p>Professional framing, remodeling, roofing, and complete property upgrades.</p>
+        </div>
+
+        <div class="card">
+            <h3>Tree Services</h3>
+            <p>Tree trimming, removal, cleanup, and ongoing property maintenance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Private Security</h3>
+            <p>Confidential surveillance, investigations, tracking, and asset protection.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+        <h2>Contact Us Today</h2>
+
+        <p><strong>Owner:</strong> Keith Stivers</p>
+        <p><strong>Phone:</strong> 502-631-7619</p>
+        <p><strong>Email:</strong> sspropertyman23@gmail.com</p>
+
+        <br>
+
+        <p><strong>Koriey Stivers</strong></p>
+        <p><strong>Phone:</strong> 502-495-8918</p>
+    </div>
+</section>
+
+<section>
+    <div class="about">
+        <h2>Completed Projects</h2>
+        <p>Upload and showcase photos and videos from completed jobs.</p>
+
+        <div class="projects">
+            <div class="card">
+                <h3>Construction Projects</h3>
+                <p>Display completed framing, remodeling, and building projects.</p>
+            </div>
+
+            <div class="card">
+                <h3>Tree Service Jobs</h3>
+                <p>Showcase tree trimming, cleanup, and removal work.</p>
+            </div>
+
+            <div class="card">
+                <h3>Roofing & Exterior Work</h3>
+                <p>Highlight roofing installations, repairs, and exterior improvements.</p>
+            </div>
+        </div>
+
+        <br>
+
+        <input type="file" multiple>
+    </div>
+</section>
+
+<section>
+    <div class="review-box">
+        <h2>Leave Us A Review</h2>
+
+        <p>We value customer feedback. Tell us about your experience.</p>
+
+        <form>
+            <input type="text" placeholder="Your Name">
+
+            <textarea placeholder="Write your review here..."></textarea>
+
+            <button type="submit">Submit Review</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 S&S Solutions. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
